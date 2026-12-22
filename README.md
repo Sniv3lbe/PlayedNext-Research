@@ -1,30 +1,36 @@
-# DJ sets in 2026
+# What DJs played in 2026
 
-Three aggregate tables from 12,327 public DJ sets documented between 1 January and 21 December 2026. The snapshot contains 410,579 identified entries among 461,654 tracklist positions.
+Rank 1’s *Airwave (Radio Vocal Edit)* appears in 2,089 of the 196,265 sets documented from 1 January through 21 December 2026. ANOTR & 54 Ultra’s *Talk To You* follows in 2,003. That is a difference of just 86 sets.
 
-ANOTR & 54 Ultra’s *Talk To You* appeared in 311 sets, or 2.52% of this sample. *Jamaican (Bam Bam)* by HUGEL & SOLTO (FR) appeared in 260. Among the 2,104 sets tagged Techno, Rank 1’s *Airwave (Radio Vocal Edit)* appeared 43 times.
+Among the 1,679 sets credited to at least one of the 26 featured DJs, the most frequent entry is the acappella of *Walking On A Dream* by Empire Of The Sun. It appears in 105 sets. A vocal can be layered over another record, so this figure cannot tell us how often the full song was played.
 
-## Files
+## Download the tables
 
-| UTF-8 CSV | Rows | What is counted |
+| File | Rows | Each count measures |
 | --- | ---: | --- |
-| charts-most-played.csv | 100 | Distinct sets per catalogue track ID |
-| reports-techno-2026.csv | 100 | Distinct sets tagged Techno per catalogue track ID |
-| reports-labels-by-genre.csv | 58 | Leading label per style, sets with that label and total sets in that style |
+| charts-most-played.csv | 100 | Distinct sets containing the track |
+| reports-featured-djs-2026.csv | 100 | Distinct sets containing the track in the 26-DJ selection |
+| reports-techno-2026.csv | 100 | Distinct sets containing the track among 25,794 sets tagged Techno |
+| reports-labels-by-genre.csv | 66 | Distinct sets featuring the leading label in each style, with the style total |
 
-Each row is an aggregate. The two SVG charts show the first five entries of the corresponding rankings. The original graphics are available under CC0 1.0.
+The CSV files use UTF-8. Three SVG charts show the five leading entries in each track ranking. The original chart graphics are available under CC0 1.0.
 
-## Selection and limitations
+## How we counted
 
-A set had to be playable, associated with a 2026 event, dated within the window and have at least 20 identified tracks. A repeated title in the same set counts once. One DJ can contribute multiple performances. Each catalogue version is counted separately and a rebroadcast may have its own set ID. Ties use catalogue ID order.
+Of 230,886 public tracklists with at least one identified entry, we excluded 631 with an inconsistent event or recording year, 4,078 with another year in the title and 29,776 without an eligible DJ credit. Removing schedule entries, links and placeholders left another 136 sets without an identified record. Title checks can exclude valid performances that mention another year.
 
-Labels are counted once per set and may have separate entries for different imprints. Generic entries such as Free and Self Released were excluded. Each style has a minimum of 30 sets. A set can have multiple style tags, so the denominators cannot be added together. The listening context is tagged at set level. A track in a Techno set can itself belong to another style.
+The remaining sets contain 3,362,046 identified entries in 4,099,676 tracklist positions. We count each track ID once per set ID. Ties use catalogue ID order. A set can be a radio show or a performance without a linked event. Rebroadcasts and versions may have separate IDs. DJs with more documented sets have greater weight. These figures measure frequency in the catalogue. They cannot establish worldwide popularity, unique DJ counts or audience size.
 
-Coverage follows available tracklists and identification quality. These counts describe the documented sample. Extrapolating them to a worldwide market share would require an independent sampling frame.
+The featured group includes all eligible sets credited to any of the following DJs with cross-checked MusicBrainz and Wikidata identities. Shared sets count once in the combined sample. The selection is curated and carries no ranking of the DJs themselves.
 
-## Source and citation
+Above & Beyond, Adam Beyer, AFROJACK, Alesso, Amelie Lens, Armin van Buuren, Axwell, Boris Brejcha, CamelPhat, Carl Cox, Charlotte de Witte, David Guetta, Diplo, DJ Snake, Eric Prydz, Fatboy Slim, Fedde Le Grand, Hardwell, John Summit, Martin Garrix, Nora En Pure, Oliver Heldens, Paul van Dyk, Richie Hawtin, Solomun, Steve Aoki.
 
-PlayedNext (2026). *DJ sets in 2026*. Snapshot ending 21 December 2026, version 1.0. Open the source below for the methods and links to examples.
+Styles describe the whole set. Multiple styles can apply, so adding style totals would double-count some sets. A style needs at least 30 sets and an identified label. Each label counts once per set. We omit generic credits such as “Free” or “Self Released”. Separate imprints can have separate IDs.
 
-PlayedNext — tracklists et IDs de DJ sets  
-[https://playednext.com](https://playednext.com/reports?utm_source=github&utm_medium=referral&utm_campaign=bl)
+## Citation
+
+PlayedNext (2026). *What DJs played in 2026*. Version 2.0, data through 21 December 2026. This edition expands the original event-only chart of 12,327 playable sets with 20 or more identified tracks. The source includes examples and a separate methodology for event studies.
+
+PlayedNext — DJ set tracklists and track IDs
+
+[PlayedNext](https://playednext.com/reports?utm_source=github&utm_medium=referral&utm_campaign=bl)
